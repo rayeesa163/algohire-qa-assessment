@@ -22,7 +22,7 @@ Complete QA engineering submission covering product analysis, exploratory testin
 | Evidence | [`evidence/`](evidence/README.md) | Screenshots and DevTools captures mapped to Bug IDs and Test IDs |
 
 ## Walkthrough Video
-- **Link:** `[Insert Google Drive or Loom link with view access before submission]`
+- **Link:** `https://www.loom.com/share/375ff7505f794955ae81ec6dc05723bc`
 
 ## AI Tools Note
 AI assistance (Gemini) was used as a QA mentor to structure deliverables, draft boilerplate scripts, and format documentation. Every website defect and screenshot observation was captured and verified manually in Chrome on Windows 11, all SQL queries were executed and verified against the exact assessment schema, and the Postman collection and Playwright tests are structured for live execution without fabricated results.
